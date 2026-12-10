@@ -6,12 +6,12 @@
 - **Started**: `2026-09-10T09:32:54Z`
 - **Last Updated**: `2026-09-10T12:38:41Z`
 - **Total Interaction Steps**: `164`
-- **Repository Archive**: [`Pipeline-Water-Flow-Rate-and-Structural-Tilt-Monitor`](https://github.com/ALWINTR/Pipeline-Water-Flow-Rate-and-Structural-Tilt-Monitor)
+- **Repository Archive**: [`ESP32-Flow-Tilt-Monitor`](https://github.com/ALWINTR/ESP32-Flow-Tilt-Monitor)
 
 ---
 ## 📋 Overview & Technical Architecture
 
-Real-time liquid flow rate and pipe structural tilt angle monitoring station using ESP32, YF-S201, and SW-520D
+ESP32 interrupt-driven liquid flow rate meter and structural pipe tilt monitoring node using YF-S201 and SW-520D
 
 ---
 ## 💬 Engineering Session Transcript
